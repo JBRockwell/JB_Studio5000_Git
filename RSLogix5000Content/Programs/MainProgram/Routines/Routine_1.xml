@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Routine Name="Routine_1" Type="RLL">
+  <RLLContent>
+    <Rung Type="N">
+      <Text><![CDATA[XIC(Tag1.0)OTE(Tag1.1);]]></Text>
+    </Rung>
+  </RLLContent>
+</Routine>
